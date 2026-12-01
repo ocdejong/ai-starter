@@ -51,10 +51,10 @@
     "@ai-starter/config": "workspace:*",
     "@playwright/test": "^1.65.1",
     "@types/node": "^24",
-    "dependency-cruiser": "^18.8.0",
+    "dependency-cruiser": "^18.9.0",
     "dotenv-cli": "^11.1.0",
-    "knip": "^6.47.0",
-    "squawk-cli": "^2.73.0",
+    "knip": "^6.48.0",
+    "squawk-cli": "^2.74.0",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
