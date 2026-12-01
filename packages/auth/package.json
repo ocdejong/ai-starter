@@ -14,8 +14,8 @@
   },
   "dependencies": {
     "@ai-starter/db": "workspace:*",
-    "@better-auth/expo": "1.7.27",
-    "better-auth": "^1.7.27"
+    "@better-auth/expo": "1.7.28",
+    "better-auth": "^1.7.28"
   },
   "devDependencies": {
     "@ai-starter/config": "workspace:*",
