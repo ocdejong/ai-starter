@@ -17,7 +17,7 @@
     "@ai-starter/config": "workspace:*",
     "@types/node": "^24",
     "typescript": "^6.0.3",
-    "use-intl": "^4.15.1",
+    "use-intl": "^4.15.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   }
